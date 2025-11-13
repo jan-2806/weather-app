@@ -1,0 +1,27 @@
+/* style.css */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{height:100vh;display:flex;justify-content:center;align-items:center;transition:background .6s,color .6s}
+body.dark{background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);color:#fff}
+body.light{background:linear-gradient(135deg,#dbe6f6,#c5796d);color:#333}
+.container{width:380px;background:rgba(255,255,255,0.15);backdrop-filter:blur(15px);border-radius:20px;padding:30px 35px;text-align:center;transition:all .5s;box-shadow:0 8px 25px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.1)}
+body.light .container{background:rgba(255,255,255,.6);color:#222;box-shadow:0 8px 25px rgba(0,0,0,.1);border:1px solid rgba(0,0,0,.1)}
+h1{font-size:1.8rem;margin-bottom:20px;letter-spacing:1px}
+.theme-toggle{position:absolute;top:20px;right:30px;background:rgba(255,255,255,.2);border:none;border-radius:30px;padding:10px 15px;cursor:pointer;color:#fff;font-size:1rem;transition:background .3s,transform .3s}
+.theme-toggle:hover{background:rgba(255,255,255,.4);transform:scale(1.05)}
+body.light .theme-toggle{color:#333;background:rgba(255,255,255,.7)}
+.search-box{display:flex;justify-content:center;margin-bottom:20px}
+input{width:70%;padding:10px;border-radius:10px;border:none;outline:none;font-size:1rem;background:rgba(255,255,255,.3);color:inherit}
+input::placeholder{color:#ccc}
+button{margin-left:10px;padding:10px 15px;border:none;border-radius:10px;background:linear-gradient(135deg,#00c6ff,#0072ff);color:white;cursor:pointer;font-size:1rem;font-weight:500;transition:all .3s}
+button:hover{background:linear-gradient(135deg,#0072ff,#00c6ff);transform:scale(1.05)}
+.weather-box{margin-top:25px;animation:fadeIn .6s}
+.weather-box img{width:90px;height:90px;filter:drop-shadow(0 0 10px rgba(255,255,255,.3))}
+.temp{font-size:2.8rem;font-weight:600;margin:10px 0;color:#00c6ff}
+body.light .temp{color:#0072ff}
+.desc{font-size:1.2rem;text-transform:capitalize;margin-bottom:10px}
+.weather-box h3{font-weight:500;margin-top:10px}
+.extra-info{display:flex;justify-content:space-around;margin-top:15px;font-size:.95rem}
+.extra-info div{background:rgba(255,255,255,.15);padding:10px 15px;border-radius:12px;border:1px solid rgba(255,255,255,.1)}
+body.light .extra-info div{background:rgba(255,255,255,.5);border:1px solid rgba(0,0,0,.1)}
+.footer{margin-top:20px;font-size:.8rem;opacity:.8}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
